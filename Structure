@@ -1,0 +1,10 @@
+esp32s3-xmc-flash-fix/
+├── README.md
+├── .gitignore
+├── patch/
+│   └── is_xmc_chip_strict.c
+├── bootloader/
+│   └── bootloader.bin          <- copy from C:\esp\xmcfix\hello_world\build\bootloader\
+└── examples/
+    ├── fast_blue_blink/fast_blue_blink.ino
+    └── flash_psram_test/flash_psram_test.ino
